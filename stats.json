@@ -4,10 +4,10 @@
    {
     "appid": 730,
     "n": "Counter-Strike 2",
-    "h": 2954.6,
+    "h": 2956.8,
     "a": 1,
     "t": 1,
-    "last": 1794344197000,
+    "last": 1795037762000,
     "img": "covers/steam/730.jpg"
    },
    {
@@ -34,7 +34,7 @@
     "h": 39.2,
     "a": 49,
     "t": 164,
-    "last": 1789505513000,
+    "last": 1795278270000,
     "img": "covers/steam/1551360.jpg"
    },
    {
@@ -292,7 +292,7 @@
   ],
   "totals": {
    "games": 32,
-   "hours": 3328,
+   "hours": 3331,
    "achievements": 203
   }
  },
@@ -303,7 +303,7 @@
     "h": 148.5,
     "a": 0,
     "t": 0,
-    "last": 1794175299350,
+    "last": 1795357024770,
     "img": "covers/psn/PPSA01923_00.png"
    },
    {
@@ -723,6 +723,14 @@
     "img": "covers/psn/NPWR13872_00.png"
    },
    {
+    "n": "Mafia: The Old Country",
+    "h": 0.2,
+    "a": 0,
+    "t": 63,
+    "last": 1795355549040,
+    "img": "covers/psn/NPWR38792_00.png"
+   },
+   {
     "n": "THE PLAYROOM",
     "h": 0.2,
     "a": 0,
@@ -795,6 +803,14 @@
     "img": "covers/psn/NPWR09799_00.png"
    },
    {
+    "n": "HITMAN 3",
+    "h": 0,
+    "a": 17,
+    "t": 84,
+    "last": 1795298560000,
+    "img": "covers/psn/NPWR21820_00.png"
+   },
+   {
     "n": "Mad Max",
     "h": 0,
     "a": 17,
@@ -809,14 +825,6 @@
     "t": 45,
     "last": 1777215277320,
     "img": "covers/psn/NPWR19785_00.png"
-   },
-   {
-    "n": "HITMAN 3",
-    "h": 0,
-    "a": 16,
-    "t": 84,
-    "last": 1794151291000,
-    "img": "covers/psn/NPWR21820_00.png"
    },
    {
     "n": "Uncharted 4: A Thief’s End™",
@@ -915,14 +923,6 @@
     "img": "covers/psn/NPWR15848_00.png"
    },
    {
-    "n": "Mafia: The Old Country",
-    "h": 0,
-    "a": 0,
-    "t": 63,
-    "last": 1793529921000,
-    "img": "covers/psn/NPWR38792_00.png"
-   },
-   {
     "n": "FIFA 16",
     "h": 0,
     "a": 0,
@@ -941,7 +941,7 @@
   ],
   "ps3": [],
   "trophies": {
-   "bronze": 667,
+   "bronze": 668,
    "silver": 121,
    "gold": 30,
    "platinum": 1
@@ -980,5 +980,5 @@
    }
   ]
  },
- "updated": "2026-11-16T14:17:21.060Z"
+ "updated": "2026-11-23T16:50:29.177Z"
 }
