@@ -4,10 +4,10 @@
    {
     "appid": 730,
     "n": "Counter-Strike 2",
-    "h": 2960.1,
+    "h": 2963.9,
     "a": 1,
     "t": 1,
-    "last": 1795893419000,
+    "last": 1796429480000,
     "img": "covers/steam/730.jpg"
    },
    {
@@ -292,7 +292,7 @@
   ],
   "totals": {
    "games": 32,
-   "hours": 3334,
+   "hours": 3338,
    "achievements": 203
   }
  },
@@ -300,10 +300,10 @@
   "games": [
    {
     "n": "Fortnite",
-    "h": 150.7,
+    "h": 152.5,
     "a": 0,
     "t": 0,
-    "last": 1795882758590,
+    "last": 1796163980310,
     "img": "covers/psn/PPSA01923_00.png"
    },
    {
@@ -523,6 +523,14 @@
     "img": "covers/psn/NPWR27620_00.png"
    },
    {
+    "n": "Grand Theft Auto VI",
+    "h": 5.6,
+    "a": 1,
+    "t": 55,
+    "last": 1796665879000,
+    "img": "covers/psn/NPWR21085_00.png"
+   },
+   {
     "n": "TEKKEN 7",
     "h": 5.5,
     "a": 13,
@@ -580,10 +588,10 @@
    },
    {
     "n": "Sackboy: A Big Adventure",
-    "h": 2.6,
+    "h": 2.7,
     "a": 5,
     "t": 46,
-    "last": 1795801635440,
+    "last": 1796371034100,
     "img": "covers/psn/NPWR19950_00.png"
    },
    {
@@ -611,6 +619,14 @@
     "img": "covers/psn/CUSA11751_00.png"
    },
    {
+    "n": "DRIVECLUB™",
+    "h": 1.9,
+    "a": 8,
+    "t": 128,
+    "last": 1796471353320,
+    "img": "covers/psn/NPWR05254_00.png"
+   },
+   {
     "n": "RIDERS REPUBLIC",
     "h": 1.9,
     "a": 2,
@@ -633,14 +649,6 @@
     "t": 34,
     "last": 1706916255740,
     "img": "covers/psn/NPWR28014_00.png"
-   },
-   {
-    "n": "DRIVECLUB™",
-    "h": 1.5,
-    "a": 8,
-    "t": 128,
-    "last": 1793651952330,
-    "img": "covers/psn/NPWR05254_00.png"
    },
    {
     "n": "Rocket League®",
@@ -941,7 +949,7 @@
   ],
   "ps3": [],
   "trophies": {
-   "bronze": 670,
+   "bronze": 671,
    "silver": 121,
    "gold": 30,
    "platinum": 1
@@ -980,5 +988,5 @@
    }
   ]
  },
- "updated": "2026-11-30T17:46:34.503Z"
+ "updated": "2026-12-07T17:52:36.429Z"
 }
