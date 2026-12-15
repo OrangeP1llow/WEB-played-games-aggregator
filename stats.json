@@ -300,10 +300,10 @@
   "games": [
    {
     "n": "Fortnite",
-    "h": 152.5,
+    "h": 153.9,
     "a": 0,
     "t": 0,
-    "last": 1796163980310,
+    "last": 1797089829590,
     "img": "covers/psn/PPSA01923_00.png"
    },
    {
@@ -427,6 +427,14 @@
     "img": "covers/psn/NPWR11619_00.png"
    },
    {
+    "n": "Grand Theft Auto VI",
+    "h": 19.4,
+    "a": 4,
+    "t": 55,
+    "last": 1797281870060,
+    "img": "covers/psn/NPWR21085_00.png"
+   },
+   {
     "n": "Mortal Kombat 11",
     "h": 18.9,
     "a": 0,
@@ -521,14 +529,6 @@
     "t": 54,
     "last": 1777408236490,
     "img": "covers/psn/NPWR27620_00.png"
-   },
-   {
-    "n": "Grand Theft Auto VI",
-    "h": 5.6,
-    "a": 1,
-    "t": 55,
-    "last": 1796665879000,
-    "img": "covers/psn/NPWR21085_00.png"
    },
    {
     "n": "TEKKEN 7",
@@ -949,22 +949,22 @@
   ],
   "ps3": [],
   "trophies": {
-   "bronze": 671,
+   "bronze": 674,
    "silver": 121,
    "gold": 30,
    "platinum": 1
   },
-  "level": 203,
+  "level": 204,
   "apps": [
+   {
+    "n": "YouTube",
+    "h": 7.8,
+    "category": "ps5_native_media_app"
+   },
    {
     "n": "Spotify",
     "h": 3.7,
     "category": "ps5_web_based_media_app"
-   },
-   {
-    "n": "YouTube",
-    "h": 7.7,
-    "category": "ps5_native_media_app"
    },
    {
     "n": "Spotify",
@@ -988,5 +988,5 @@
    }
   ]
  },
- "updated": "2026-12-15T07:20:31.160Z"
+ "updated": "2026-12-15T08:51:41.483Z"
 }
