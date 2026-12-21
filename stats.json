@@ -379,6 +379,14 @@
     "img": "covers/psn/NPWR17130_00.png"
    },
    {
+    "n": "Grand Theft Auto VI",
+    "h": 27.8,
+    "a": 6,
+    "t": 55,
+    "last": 1797803941000,
+    "img": "covers/psn/NPWR21085_00.png"
+   },
+   {
     "n": "WATCH_DOGS® 2",
     "h": 26.8,
     "a": 45,
@@ -425,14 +433,6 @@
     "t": 58,
     "last": 1647717761470,
     "img": "covers/psn/NPWR11619_00.png"
-   },
-   {
-    "n": "Grand Theft Auto VI",
-    "h": 19.4,
-    "a": 4,
-    "t": 55,
-    "last": 1797281870060,
-    "img": "covers/psn/NPWR21085_00.png"
    },
    {
     "n": "Mortal Kombat 11",
@@ -949,7 +949,7 @@
   ],
   "ps3": [],
   "trophies": {
-   "bronze": 674,
+   "bronze": 676,
    "silver": 121,
    "gold": 30,
    "platinum": 1
@@ -988,5 +988,5 @@
    }
   ]
  },
- "updated": "2026-12-15T08:51:41.483Z"
+ "updated": "2026-12-21T13:49:00.413Z"
 }
